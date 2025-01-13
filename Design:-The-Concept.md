@@ -1,5 +1,3 @@
-# Design: The Concept
-
 Phase one of the project is the design and concept of the device. I posed three questions in the introduction, so I will at least work to answer them.
 
 
